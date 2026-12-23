@@ -1,0 +1,124 @@
+{
+  "is-design-engineer": [
+    "sdlc-method-selection",
+    "software-acquisition-reuse",
+    "project-selection",
+    "project-planning-management",
+    "requirements-engineering",
+    "process-modeling",
+    "conceptual-data-modeling",
+    "logical-physical-database",
+    "forms-reports-design",
+    "interface-dialogue-design",
+    "input-validation",
+    "usability-human-factors",
+    "distributed-internet-architecture",
+    "implementation-testing-deployment",
+    "systems-maintenance",
+    "design-assurance-review"
+  ],
+  "sdlc-method-selection": [
+    "project-selection",
+    "project-planning-management",
+    "requirements-engineering",
+    "implementation-testing-deployment"
+  ],
+  "software-acquisition-reuse": [
+    "project-planning-management",
+    "distributed-internet-architecture",
+    "implementation-testing-deployment"
+  ],
+  "project-selection": [
+    "sdlc-method-selection",
+    "project-planning-management",
+    "software-acquisition-reuse"
+  ],
+  "project-planning-management": [
+    "project-selection",
+    "sdlc-method-selection",
+    "requirements-engineering",
+    "implementation-testing-deployment",
+    "software-acquisition-reuse"
+  ],
+  "requirements-engineering": [
+    "process-modeling",
+    "conceptual-data-modeling",
+    "project-planning-management",
+    "design-assurance-review"
+  ],
+  "process-modeling": [
+    "requirements-engineering",
+    "conceptual-data-modeling",
+    "interface-dialogue-design",
+    "design-assurance-review"
+  ],
+  "conceptual-data-modeling": [
+    "requirements-engineering",
+    "process-modeling",
+    "logical-physical-database",
+    "design-assurance-review"
+  ],
+  "logical-physical-database": [
+    "conceptual-data-modeling",
+    "requirements-engineering",
+    "design-assurance-review"
+  ],
+  "forms-reports-design": [
+    "requirements-engineering",
+    "input-validation",
+    "interface-dialogue-design",
+    "usability-human-factors",
+    "logical-physical-database"
+  ],
+  "interface-dialogue-design": [
+    "forms-reports-design",
+    "input-validation",
+    "usability-human-factors",
+    "process-modeling",
+    "design-assurance-review"
+  ],
+  "input-validation": [
+    "forms-reports-design",
+    "interface-dialogue-design",
+    "usability-human-factors",
+    "logical-physical-database"
+  ],
+  "usability-human-factors": [
+    "forms-reports-design",
+    "interface-dialogue-design",
+    "input-validation",
+    "design-assurance-review"
+  ],
+  "distributed-internet-architecture": [
+    "requirements-engineering",
+    "project-planning-management",
+    "software-acquisition-reuse",
+    "implementation-testing-deployment",
+    "systems-maintenance"
+  ],
+  "implementation-testing-deployment": [
+    "requirements-engineering",
+    "design-assurance-review",
+    "distributed-internet-architecture",
+    "systems-maintenance"
+  ],
+  "systems-maintenance": [
+    "implementation-testing-deployment",
+    "requirements-engineering",
+    "distributed-internet-architecture",
+    "design-assurance-review"
+  ],
+  "design-assurance-review": [
+    "requirements-engineering",
+    "process-modeling",
+    "conceptual-data-modeling",
+    "logical-physical-database",
+    "forms-reports-design",
+    "interface-dialogue-design",
+    "input-validation",
+    "usability-human-factors",
+    "distributed-internet-architecture",
+    "implementation-testing-deployment",
+    "systems-maintenance"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "project": "IS Design",
+  "version": "1.0.0",
+  "reference": "Modern Systems Analysis and Design, 8th Edition (2017)",
+  "skills": [
+    {
+      "id": "conceptual-data-modeling",
+      "path": ".opencode/skills/conceptual-data-modeling/SKILL.md"
+    },
+    {
+      "id": "design-assurance-review",
+      "path": ".opencode/skills/design-assurance-review/SKILL.md"
+    },
+    {
+      "id": "distributed-internet-architecture",
+      "path": ".opencode/skills/distributed-internet-architecture/SKILL.md"
+    },
+    {
+      "id": "forms-reports-design",
+      "path": ".opencode/skills/forms-reports-design/SKILL.md"
+    },
+    {
+      "id": "implementation-testing-deployment",
+      "path": ".opencode/skills/implementation-testing-deployment/SKILL.md"
+    },
+    {
+      "id": "input-validation",
+      "path": ".opencode/skills/input-validation/SKILL.md"
+    },
+    {
+      "id": "interface-dialogue-design",
+      "path": ".opencode/skills/interface-dialogue-design/SKILL.md"
+    },
+    {
+      "id": "is-design-engineer",
+      "path": ".opencode/skills/is-design-engineer/SKILL.md"
+    },
+    {
+      "id": "logical-physical-database",
+      "path": ".opencode/skills/logical-physical-database/SKILL.md"
+    },
+    {
+      "id": "process-modeling",
+      "path": ".opencode/skills/process-modeling/SKILL.md"
+    },
+    {
+      "id": "project-planning-management",
+      "path": ".opencode/skills/project-planning-management/SKILL.md"
+    },
+    {
+      "id": "project-selection",
+      "path": ".opencode/skills/project-selection/SKILL.md"
+    },
+    {
+      "id": "requirements-engineering",
+      "path": ".opencode/skills/requirements-engineering/SKILL.md"
+    },
+    {
+      "id": "sdlc-method-selection",
+      "path": ".opencode/skills/sdlc-method-selection/SKILL.md"
+    },
+    {
+      "id": "software-acquisition-reuse",
+      "path": ".opencode/skills/software-acquisition-reuse/SKILL.md"
+    },
+    {
+      "id": "systems-maintenance",
+      "path": ".opencode/skills/systems-maintenance/SKILL.md"
+    },
+    {
+      "id": "usability-human-factors",
+      "path": ".opencode/skills/usability-human-factors/SKILL.md"
+    }
+  ]
+}

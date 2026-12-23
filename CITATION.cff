@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use IS Design, please cite this repository."
+title: "IS Design: Systems Analysis and Design Engineering Skills"
+version: 1.0.0
+date-released: 2026-12-23
+type: software
+license: MIT
+abstract: "A modular OpenCode skill set for reference-aware systems analysis, design, implementation, testing and maintenance."
